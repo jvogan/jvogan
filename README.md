@@ -2,7 +2,7 @@
 
 **BioTools**
 - [Motif](https://github.com/jvogan/motif) — a molecular biology workbench for Claude Science
-- [mtrack](https://github.com/jvogan/mtrack) — measure microtubule growth and dynamics in time-lapse microscopy movies with your AI agent
+- [mtrack](https://github.com/jvogan/mtrack) — measure microtubule growth and dynamics in microscopy movies with your AI agent
 - [Claude Binder Lane](https://github.com/jvogan/claude-binder-lane) — design protein binders in Claude Science with the workflow from Anthropic's protein design study
 - [Stereofold](https://github.com/jvogan/stereofold) — view your biological structures in interactive VR with Claude and Codex
 - [Codex Surface Atlas](https://github.com/jvogan/codex-surface-atlas) — discover cell-surface targets, screen molecules, and generate protein binders in Codex
