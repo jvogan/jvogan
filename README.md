@@ -1,7 +1,8 @@
 ## My repositories map
 
 **BioTools**
-- [Motif](https://github.com/jvogan/motif) — a molecular biology workbench for Claude Science
+- [Motif](https://github.com/jvogan/motif) — a molecular biology workbench for Claude Science and Codex
+- [MolBio](https://github.com/jvogan/obsidian-molbio) — a molecular biology workbench in Obsidian for you and your AI agents
 - [mtrack](https://github.com/jvogan/mtrack) — AI-native microscopy analysis: track spots, measure microtubule dynamics, and more
 - [Claude Binder Lane](https://github.com/jvogan/claude-binder-lane) — design protein binders in Claude Science with the workflow from Anthropic's protein design study
 - [Stereofold](https://github.com/jvogan/stereofold) — view your biological structures in interactive VR with Claude and Codex
