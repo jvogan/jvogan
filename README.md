@@ -21,7 +21,7 @@
 
 **Evals & Interpretability**
 - [Trace2Fold](https://github.com/jvogan/trace2fold) — an inverse-folding benchmark for LLMs: design a protein sequence from raw 3D coordinates, with no tools
-- [Model Steering](https://github.com/jvogan/model-steering) — model steering recipes, personalities, and examples, including Golden Gate Bridge Glimmer.
+- [Model Steering](https://github.com/jvogan/model-steering) — model steering recipes, personalities, and examples, including Golden Gate Bridge Glimmer
 - [VibeThinker-3B J Lens](https://github.com/jvogan/vibethinker-3b-jlens) — a Jacobian lens for VibeThinker-3B: watch an answer take shape layer by layer
 
 **Orchestration & Agent Infra**
